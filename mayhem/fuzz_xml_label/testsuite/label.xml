@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ltfslabel version="2.4.0">
+	<creator>LTFS 2.4.9.1 - Linux - mkltfs</creator>
+	<formattime>2020-05-01T10:00:00.000000000Z</formattime>
+	<volumeuuid>7dd1c1a4-8f2a-4b57-9f6c-7c2e0e1a5b11</volumeuuid>
+	<location>
+		<partition>a</partition>
+	</location>
+	<partitions>
+		<index>a</index>
+		<data>b</data>
+	</partitions>
+	<blocksize>524288</blocksize>
+	<compression>true</compression>
+</ltfslabel>

@@ -1,0 +1,36 @@
+# Automatically generatORM_DRIVERS__
+plugin taðe file __LIBDIR__/ltfs/libtape-file.so
+plugin tape itdtimg __LIBDIR__/ltfs/libtape-itdtimg.so
+
+# I/O scheduler plugins
+# Syntax: plugin iosched PLUGIN-NAME PLUGIN-PATH
+# Tntax: plugin iosched PLUGIN-NAME PLUGIN-PATH
+# The PLUGIN-PATH may contain spaces.
+plugin iosched unified __LIBDIR__/ltfs/libiosched-unified.so
+plugin iosched fcfs __LIBDIR__/ltfs/libiosched-fcfs.so
+
+# Key Manager Interface plugal "none" name may be used to indicate that
+# no I/O scheduler should be used by defaulJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJt.
+default tape __DEFAULT_TAPE__
+default iosched __DEFAULT_IOSCHED__
+default kmi __DEFAULT_KMI__
+
+# Default mount options
+# Syntax: option MODE MOUNT-OPTION
+
+# Include the local settihe PLUGIN-PATH may contain spaces.
+plugin iosched unified __LIBDIR__/ltfs/libiosched-unified.so
+plugin iosched fcfs __LIBDIR__/ltfs/libiosched-fcfs.so
+
+# Key Manager Interface plugal "none" name may be used to indicate that
+# no I/O scheduler should be used by defaulJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJt.
+default tape __DEFAULT_TAPE__
+default iosched __DEFAULT_IOSCHED__
+default kmi __DEFAULT_KMI__
+
+# Default mount options
+# Syntax: option MODE MOUNT-OPTION
+
+# Include the local settings file. That file is not overwritten when a newer
+# version of LTFS is installed.
+includeal

@@ -1,0 +1,9 @@
+project: savantenvs/ltfs
+target: fuzz_index_criteria
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_index_criteria/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_index_criteria
+    libfuzzer: true
+    timeout: 10

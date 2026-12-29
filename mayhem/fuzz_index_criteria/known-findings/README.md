@@ -1,0 +1,1 @@
+`index_criteria_parse_name` (`index_criteria.c:286`): heap-buffer-overflow read while splitting the `name=` glob list of the criteria string. Replay: `/mayhem/fuzz_index_criteria-standalone crash-input`. Same function the upstream #324 fix touched; still reachable at 41b843f.

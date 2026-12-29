@@ -1,0 +1,1 @@
+Label parser, `xml_reader_libltfs.c:333`: signed integer overflow (`100 * <int>`) while parsing a numeric value (UBSan, halting). Replay: `/mayhem/fuzz_xml_label-standalone crash-input`. Found by the integration's first local fuzz run; not fixed upstream at 41b843f.

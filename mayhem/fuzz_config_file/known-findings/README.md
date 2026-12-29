@@ -1,0 +1,1 @@
+`_config_file_parse_plugin` (`config_file.c:649-650`): heap-use-after-free, strcmp on a string freed on the next line, on a malformed `plugin` line. Replay: `/mayhem/fuzz_config_file-standalone crash-input`. Found at 41b843f.
